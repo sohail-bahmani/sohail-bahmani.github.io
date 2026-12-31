@@ -335,8 +335,7 @@ ul.paper li::before{
 
 .paper li.sub::before{
 	background-color: #ffffff;
-	border-color: #2e2e2e;
-	border-width: 1pt;
+	border: 1px solid #2e2e2e;
 	color: #2e2e2e;
 	/* background-image: radial-gradient(#fad400 40%, #F8F5F1 100%); */
 }
